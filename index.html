@@ -13,12 +13,18 @@
 :root{color-scheme:light;--ink:#193f48;--muted:#59757b;--green:#147d58;--green-dark:#0c5d42;--mint:#e8f4eb;--sky:#e5f4fa;--line:#cbdedc;--gold:#ffdf91;--orange:#a65c15;--white:#fff;--shadow:0 10px 32px #244f4920;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 *{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#eaf5e9 0%,#e7f4fc 60%,#fff5de 100%);color:var(--ink);min-height:100vh;min-height:100dvh}button,input,select{font:inherit}button{cursor:pointer;touch-action:manipulation;border:0;border-radius:12px;font-weight:750;line-height:1.15;transition:background .15s,transform .15s;min-height:44px}button:hover:not(:disabled){filter:brightness(.97)}button:active:not(:disabled){transform:translateY(1px)}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #1979ae;outline-offset:3px}input,select{border:1.5px solid #aec8c9;border-radius:10px;background:white;color:var(--ink);padding:10px;text-align:center;min-height:44px;min-width:0}input{width:100%;font-size:17px;font-weight:700}input[readonly]{background:#e5f5e9;color:#137047;border-color:#94c5a5}input.bad{border-color:#c9534d;background:#fff2ef}h1,h2,h3,p{margin:0}h1{font-size:clamp(1.45rem,3vw,2.1rem);letter-spacing:-.04em}h2{font-size:1.3rem;letter-spacing:-.025em}h3{font-size:1rem}p{line-height:1.5}.small{font-size:.89rem;color:var(--muted)}.shell{max-width:1180px;margin:auto;padding:20px max(16px,env(safe-area-inset-right)) 30px max(16px,env(safe-area-inset-left))}
 .topbar{display:flex;align-items:center;gap:15px;margin-bottom:16px}.logo{width:148px;aspect-ratio:16/9;object-fit:cover;border-radius:15px;box-shadow:0 4px 12px #163a4030;display:block}.brand{flex:1;min-width:0}.brand p{font-size:.93rem;color:#467179}.album-btn{background:#fff;border:1px solid var(--line);color:var(--ink);padding:11px 15px;display:flex;gap:8px;align-items:center}.album-btn b{font-size:.92rem}.travel-progress{height:10px;border-radius:100px;background:#d3e6e5;overflow:hidden}.travel-progress span{display:block;height:100%;background:linear-gradient(90deg,#6bc28d,#23a4bc);border-radius:100px;transition:width .3s}.statusline{display:flex;justify-content:space-between;font-size:.82rem;font-weight:700;color:var(--muted);gap:10px;margin:6px 0 15px}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:13px}.step{display:flex;gap:7px;align-items:center;justify-content:center;min-width:0;padding:10px 5px;background:#ffffff9a;border:1px solid #d5e5e3;border-radius:12px;font-weight:700;color:#59757b;font-size:.9rem}.step-num{background:#dce7e6;border-radius:50%;height:25px;width:25px;display:grid;place-items:center;flex:none;font-size:.85rem}.step.active{background:#fff;border-color:#358b75;color:#155d4b;box-shadow:0 3px 8px #2b76631a}.step.active .step-num,.step.done .step-num{background:#27845e;color:#fff}.step.done{background:#e5f5e8;color:#236d50}
+.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:7px;margin-bottom:13px}.step{display:flex;gap:7px;align-items:center;justify-content:center;min-width:0;padding:10px 5px;background:#ffffff9a;border:1px solid #d5e5e3;border-radius:12px;font-weight:700;color:#59757b;font-size:.9rem}.step-num{background:#dce7e6;border-radius:50%;height:25px;width:25px;display:grid;place-items:center;flex:none;font-size:.85rem}.step.active{background:#fff;border-color:#358b75;color:#155d4b;box-shadow:0 3px 8px #2b76631a}.step.active .step-num,.step.done .step-num{background:#27845e;color:#fff}.step.done{background:#e5f5e8;color:#236d50}
 .layout{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:14px;align-items:start}.panel{background:#fff;border:1px solid #d4e5e2;border-radius:23px;box-shadow:var(--shadow);overflow:hidden}.figure-panel{padding:18px 12px 10px;position:sticky;top:10px}.figure-head{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:0 6px}.figure-head .shape-type{font-weight:780}.figure-head .units{font-size:.81rem;color:var(--muted)}#figure{width:100%;height:auto;display:block;max-height:490px;overflow:visible}.figure-footer{display:flex;justify-content:center;gap:7px;padding:0 8px 8px}.pill{display:inline-flex;align-items:center;gap:5px;border-radius:100px;background:#edf4f3;padding:6px 11px;font-size:.85rem;font-weight:700;color:#3e6564}.pill.good{background:#e1f4e5;color:#166344}.work{padding:23px;min-height:340px}.work h2{margin-bottom:6px}.intro{font-size:.94rem;color:var(--muted);margin-bottom:15px}.primary{color:white;background:#16815c;padding:12px 16px}.secondary{color:var(--ink);background:#e9f4f2;padding:11px 14px;border:1px solid #cfe1dd}.hint{background:#fff2d6;color:#80531a;padding:10px 12px;font-size:.87rem}.full{width:100%}.stack{display:flex;flex-direction:column;gap:10px}.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.split-row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.side-entry{display:grid;grid-template-columns:42px minmax(0,1fr) 28px 48px;gap:8px;align-items:center;border:1px solid #dfebe8;border-radius:14px;padding:10px;background:#f6faf8}.side-letter{font-size:1.05rem;font-weight:850;color:#9e5e1b}.check{padding:0 12px;min-width:44px;background:var(--green);color:white;display:grid;place-items:center;font-size:1.25rem}.check.good{background:#e1f4e5;color:var(--green-dark);opacity:1}.feedback{min-height:22px;font-size:.91rem;line-height:1.4;margin-top:8px;color:#a13736;font-weight:700}.feedback.ok{color:#176b4a}.hintbox{margin-top:9px;padding:13px 15px;background:#fff5da;border-radius:13px;border:1px solid #eddfb5;font-size:.9rem;line-height:1.45}.hintbox[hidden]{display:none}.chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:13px}.chip{padding:8px 11px;background:#f2f7f6;color:var(--ink);border:1.5px solid #c5d9d4;font-size:.92rem;font-weight:730}.chip.selected{background:#d9ecfc;border-color:#418bc0;color:#1c5e87;box-shadow:0 0 0 1px #418bc0}.chip.subtotal{background:#e8f4e8;border-color:#b3d5b9;color:#206442}.chip.subtotal.selected{background:#d9ecfc;border-color:#418bc0;color:#1c5e87}.chip.complete{background:#e2f4e6;border-color:#b5d7bc;color:#226b47}.chip:disabled{opacity:1}.chip small{font-size:.72rem;display:block;font-weight:600;opacity:.85}
 .calculator{background:#f1f8f6;padding:13px;border:1px solid #d6e5e1;border-radius:14px;margin:8px 0 11px}.calculator .calc-caption{font-size:.83rem;color:#4f716e;font-weight:700;margin-bottom:8px}.equation{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.equation .operand{width:clamp(46px,13%,70px);flex:0 1 62px;padding:8px 3px}.equation .operator{font-weight:800;font-size:1.08rem;flex:none}.equation select{width:58px;padding:8px 3px;font-weight:800}.equation .result{width:76px;flex:0 1 76px;padding:8px 3px}.equation .check{margin-left:auto}.calc-help{color:var(--muted);font-size:.86rem;margin:10px 0}.part-progress{font-size:.86rem;color:var(--green-dark);font-weight:750;margin:8px 0}.log{margin-top:12px;border-top:1px solid #e1ece9;padding-top:10px}.log summary{font-weight:730;color:#56746f;font-size:.86rem;cursor:pointer}.log ul{margin:8px 0 0;padding-left:22px;color:#386b57;font-size:.86rem;line-height:1.6}.checkmark{color:#147d58;font-weight:800}.destination{text-align:center}.destination .reward-title{color:#147851;font-size:1.35rem}.reward-img{width:100%;display:block;aspect-ratio:1.54;overflow:hidden;border-radius:14px;border:3px solid #f5db8c;margin:12px 0;box-shadow:0 4px 14px #69521320}.reward-img img{width:100%;height:100%;object-fit:contain;display:block;background:#fff}.destination .location{font-size:1.45rem;font-weight:900;margin:5px 0}.destination .country{color:#53716f;font-size:.95rem;margin-bottom:13px}.footbar{display:flex;justify-content:center;gap:16px;margin-top:18px;flex-wrap:wrap}.link-btn{background:transparent;color:#587a74;font-size:.82rem;text-decoration:underline;padding:4px 8px;min-height:38px;font-weight:650}
 dialog{max-width:min(920px,94vw);width:100%;max-height:88dvh;border:0;border-radius:22px;padding:0;color:var(--ink);box-shadow:0 14px 80px #173a4d50;background:#fff;overflow:auto}dialog::backdrop{background:#204b5d80;backdrop-filter:blur(3px)}.dialog-head{position:sticky;top:0;background:#fff;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:18px;border-bottom:1px solid #e1ece9;gap:8px}.dialog-body{padding:17px}.album-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(135px,1fr));gap:10px;margin-top:13px}.album-card{border:1px solid #dbe8e4;border-radius:12px;overflow:hidden;background:#eaf3f1;text-align:center;min-width:0}.album-card img{width:100%;display:block;aspect-ratio:1.54;object-fit:contain;background:#fff}.album-card .locked{aspect-ratio:1.54;display:grid;place-items:center;background:linear-gradient(135deg,#e1efef,#f7f7e9);font-size:1.8rem;color:#84aaa6}.album-card p{font-size:.76rem;font-weight:750;padding:7px 4px}.confetti{position:fixed;inset:0;pointer-events:none;z-index:20;overflow:hidden}.confetti i{position:absolute;top:-20px;width:10px;height:15px;border-radius:3px;animation:fall 1.65s ease-in forwards}@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(900deg);opacity:.2}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media(max-width:760px){.shell{padding-top:12px}.topbar{gap:9px}.logo{width:95px;border-radius:12px}.brand p{font-size:.77rem}.album-btn{padding:10px 9px;font-size:.85rem}.album-btn b{font-size:.78rem}.layout{grid-template-columns:1fr;gap:10px}.figure-panel{position:static;padding:11px 6px 4px}.figure-head{padding:0 9px}.figure-panel #figure{max-height:315px}.work{padding:17px;min-height:0}.step{font-size:.79rem;gap:4px;padding:8px 3px}.step-num{height:22px;width:22px}.statusline{margin-bottom:10px}.steps{margin-bottom:10px}.album-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.dialog-body{padding:10px}.album-card p{font-size:.69rem}.equation .operand{flex:0 1 54px}.equation .result{flex:0 1 64px}.figure-footer{padding-bottom:5px}.footbar{margin-top:10px}}
 @media(max-width:365px){.logo{width:76px}.brand p{display:none}.album-btn{padding:9px}.step{font-size:.72rem}.work{padding:13px}}
+
+/* Click-to-build game controls */
+.meter-row{display:flex;align-items:center;justify-content:space-between;margin:9px 0 5px;color:#52766d;font-size:.86rem}.mini-meter{height:8px;background:#dcece6;border-radius:20px;overflow:hidden;margin-bottom:12px}.mini-meter>span{display:block;height:100%;background:#35a96e;border-radius:20px;transition:width .2s}
+.edge-chips,.area-chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(91px,1fr));gap:7px}.number-chip{min-height:53px;padding:8px 6px;position:relative;box-shadow:0 2px 0 #c6d9d3}.number-chip strong{display:block;font-size:1.04rem;line-height:1.15;white-space:nowrap}.number-chip small{margin-top:4px;font-size:.71rem;font-weight:650;line-height:1.1}.number-chip.selected,.dimension.selected{background:#dceffe;border-color:#2288bb;color:#155d85;box-shadow:0 2px 0 #69a6c5}.number-chip.mystery{background:#fff3d4;border-color:#e4ba65;color:#815316;box-shadow:0 2px 0 #d9b469}.number-chip.pending{outline:2px solid #e8ad3d;outline-offset:1px;background:#ffe8a6}.number-chip.complete{box-shadow:0 2px 0 #b0d1b3}.number-chip.complete.selected{background:#dceffe;color:#155d85;border-color:#2288bb;box-shadow:0 2px 0 #69a6c5}
+.calculator{padding:14px;background:#f4faf7;margin-top:12px}.calculator h3{margin:0 0 8px;color:#234e52;line-height:1.3}.calculator.missing-box{background:#fff8e4;border-color:#ebd39b}.math-expression{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px;min-height:55px;margin:9px 0 12px}.math-token{min-width:36px;padding:8px 10px;text-align:center;border-radius:10px;background:#e0edf7;border:1px solid #b0cfe4;color:#235d83;font-size:1.2rem;font-weight:850;font-variant-numeric:tabular-nums;line-height:1.15;box-shadow:0 2px 0 #b0cfe4}.math-token.vacant{background:#fff;border:1.5px dashed #adc7ca;color:#80999a;box-shadow:none}.math-token.total{background:#fff1c9;border-color:#e8c674;color:#8c5c15;box-shadow:0 2px 0 #e8c674}.math-op{font-size:1.15rem;font-weight:850;color:#52756e}.math-unit{font-weight:750;color:#52756e;font-size:.9rem}.answer-label{font-size:.84rem;margin:10px 0 7px;font-weight:750;color:#52766d}.answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.answer{border:1.5px solid #a6c9b8;background:#fff;color:#155f48;border-radius:12px;min-height:52px;padding:9px 5px;font-size:1.28rem;font-weight:850;box-shadow:0 3px 0 #b3d3c3;font-variant-numeric:tabular-nums}.answer small{font-size:.74rem;font-weight:700;color:#54786e}.answer.wrong{background:#ffede7;border-color:#d9897c;color:#b3483d;box-shadow:none;text-decoration:line-through;opacity:.7}.answer.wrong small{color:#b3483d}.dimension-buttons{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:9px 0}.dimension{border:1.5px solid #bfd4ce;background:#fff;color:#274f54;padding:10px;box-shadow:0 2px 0 #c1d6d1;font-size:1.08rem;min-height:48px}.dimension span{color:#528378;font-size:1.2rem;margin-right:3px}.tiny-link{border:0;background:transparent;color:#507e75;font-size:.79rem;min-height:34px;padding:4px 6px;text-decoration:underline}.split-toggle{font-size:.84rem;margin-bottom:5px;padding:7px 10px;min-height:36px}.calc-help{background:#f0f7f6;border:1px dashed #c3ded5;border-radius:12px;padding:14px;line-height:1.45}.feedback{min-height:20px}
+@media(max-width:760px){.work{padding:15px}.math-expression{gap:5px}.math-token{padding:7px 8px;min-width:31px;font-size:1.09rem}.edge-chips,.area-chips{grid-template-columns:repeat(auto-fit,minmax(86px,1fr))}.number-chip small{font-size:.67rem}.answer{min-height:48px}.calculator{padding:12px}.figure-panel #figure{max-height:290px}}
 </style>
 </head>
 <body>
@@ -106,11 +112,14 @@ function partition(g,vertical=false){
  }
  return rects.map((r,i)=>vertical?{id:i,x:r.y,y:r.x,w:r.h,h:r.w}:{id:i,...r});
 }
-function mkTask(type){const shape=generate(type),g=geometry(shape.type,shape.grid,shape.widths,shape.heights);return{shape,step:1,solved:[],groups:g.edges.map(e=>({id:"e"+e.id,ids:[e.id],value:e.len})),serial:0,perLog:[],mode:0,areaDone:[],areaLog:[],rewarded:false}}
+function mkTask(type){const shape=generate(type),g=geometry(shape.type,shape.grid,shape.widths,shape.heights);return{shape,step:2,solved:[],groups:g.edges.map(e=>({id:"e"+e.id,ids:[e.id],value:e.len})),serial:0,perLog:[],mode:0,areaDone:[],areaLog:[],rewarded:false}}
 function fresh(){const typeOrder=Array.from({length:5},()=>shuffle(range(6))).flat();return{version:1,found:[],order:shuffle(range(30)),typeOrder,number:0,task:mkTask(typeOrder[0])}}
 let storageOK=true, state;
 try{const read=localStorage.getItem(KEY);state=read?JSON.parse(read):null;if(!state||state.version!==1||!state.task||!Array.isArray(state.order)||state.order.length!==30||!Array.isArray(state.found)||!Array.isArray(state.typeOrder))state=fresh()}catch(e){storageOK=false;state=fresh()}
-let selection=[],op="+",areaSelected=null,hintOpen=false;
+if(state.task.step===1)state.task.step=2;
+if(state.task.step>=3)state.task.solved=[...state.task.shape.hidden];
+let selection=[],missingActive=null,areaSelected=null,dimSelection=[],sumSelection=[],hintOpen=false;
+const choiceCache=new Map(),wrongChoices=new Map();
 function save(){try{localStorage.setItem(KEY,JSON.stringify(state));storageOK=true}catch{storageOK=false}$("saveStatus").textContent=storageOK?"Voortgang wordt op dit apparaat bewaard.":"Opslaan lukt niet in deze browser."}
 function current(){return state.task}
 function geom(){const s=current().shape;return geometry(s.type,s.grid,s.widths,s.heights)}
@@ -130,7 +139,7 @@ function renderFigure(){
  const xy=p=>[X+p[0]*scale,Y+p[1]*scale],path=g.points.map((p,i)=>(i?"L":"M")+xy(p).map(n=>n.toFixed(2)).join(" ")).join(" ")+" Z";
  const covered=t.groups.filter(gr=>gr.ids.length>1).flatMap(gr=>gr.ids);
  const chosen=t.groups.filter(gr=>selection.includes(gr.id)).flatMap(gr=>gr.ids);
- const label=(x,y,s,kind="known")=>{let fill=kind==="hidden"?"#a15e16":kind==="good"?"#1b754e":"#254e58";return '<text x="'+x+'" y="'+y+'" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="'+(kind==="known"?700:850)+'" fill="'+fill+'" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">'+esc(s)+'</text>'};
+ const label=(x,y,s,kind="known")=>{let fill=kind==="hidden"?"#a15e16":kind==="good"?"#1b754e":kind==="chosen"?"#1775a6":"#254e58";return '<text x="'+x+'" y="'+y+'" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="'+(kind==="known"?700:850)+'" fill="'+fill+'" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">'+esc(s)+'</text>'};
  let svg='<defs><clipPath id="outlineClip"><path d="'+path+'"/></clipPath>';
  R.forEach(r=>svg+='<clipPath id="part'+r.id+'"><rect x="'+(X+r.x*scale)+'" y="'+(Y+r.y*scale)+'" width="'+r.w*scale+'" height="'+r.h*scale+'"/></clipPath>');
  svg+='</defs><path d="'+path+'" fill="#eaf3f5"/>';
@@ -140,22 +149,29 @@ function renderFigure(){
   else R.forEach(r=>{
    const x=X+r.x*scale,y=Y+r.y*scale,w=r.w*scale,h=r.h*scale,done=t.areaDone.includes(r.id),sel=areaSelected===r.id;
    if(done)svg+='<g clip-path="url(#part'+r.id+')">'+tileCover(rewardId(),g,X,Y,scale)+'</g>';
-   else svg+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+(sel?"#d6ecfc":["#eaf3f5","#fff1d5","#e9f3df"][r.id%3])+'"/>';
+   else svg+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+(sel?"#d6ecfc":["#def1f9","#fff0cb","#dfefdb"][r.id%3])+'"/>';
    svg+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="none" stroke="'+(sel?"#1a79a8":"#7896a0")+'" stroke-width="'+(sel?2.5:1.5)+'" stroke-dasharray="6 4" pointer-events="none"/>';
-   if(!done)svg+='<text x="'+(x+w/2)+'" y="'+(y+h/2)+'" text-anchor="middle" dominant-baseline="central" font-size="21" font-weight="850" fill="#426976">'+(r.id+1)+'</text>';
-   if(!done)svg+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="#fff" fill-opacity="0" data-part="'+r.id+'" style="cursor:pointer"/>';
+   if(!done&&!sel)svg+='<text x="'+(x+w/2)+'" y="'+(y+h/2)+'" text-anchor="middle" dominant-baseline="central" font-size="21" font-weight="850" fill="#426976">'+(r.id+1)+'</text>';
+   if(!done||t.areaDone.length===R.length)svg+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="#fff" fill-opacity="0" data-part="'+r.id+'" style="cursor:pointer"/>';
+   if(!done&&sel){
+    const cx=x+w/2,cy=y+h/2;
+    for(const [d,arrow,val,dy] of [["w","↔",r.w,-11],["h","↕",r.h,11]]){
+     const isOn=dimSelection.includes(d),bw=Math.min(w-5,Math.max(43,18+String(val).length*12));
+     svg+='<g data-dim="'+d+'" style="cursor:pointer"><rect x="'+(cx-bw/2)+'" y="'+(cy+dy-10)+'" width="'+bw+'" height="20" rx="5" fill="'+(isOn?"#2589bb":"#ffffff")+'" stroke="#8abbd1"/><text x="'+cx+'" y="'+(cy+dy)+'" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="850" fill="'+(isOn?"#fff":"#22677f")+'">'+arrow+' '+val+'</text></g>';
+    }
+   }
+   if(done&&t.areaDone.length===R.length&&sumSelection.includes(r.id))svg+='<rect x="'+(x+2)+'" y="'+(y+2)+'" width="'+(w-4)+'" height="'+(h-4)+'" fill="none" stroke="#1b85be" stroke-width="5" pointer-events="none"/>';
   });
  }
  svg+='<path d="'+path+'" fill="none" stroke="'+(t.step>=3?"#257a53":"#346372")+'" stroke-width="3.2" stroke-linejoin="round" pointer-events="none"/>';
- if(t.step===2)g.edges.forEach(e=>{const [x,y]=xy(e.a),[x2,y2]=xy(e.b),col=chosen.includes(e.id)?"#1e8bc5":covered.includes(e.id)?"#28a561":"#346372";svg+='<line x1="'+x+'" y1="'+y+'" x2="'+x2+'" y2="'+y2+'" stroke="'+col+'" stroke-width="'+(chosen.includes(e.id)?6:4)+'" stroke-linecap="round"/>';svg+='<line x1="'+x+'" y1="'+y+'" x2="'+x2+'" y2="'+y2+'" stroke="#fff" stroke-opacity="0" stroke-width="18" data-edge="'+e.id+'" style="cursor:pointer"/>'});
+ if(t.step===2)g.edges.forEach(e=>{const [x,y]=xy(e.a),[x2,y2]=xy(e.b),col=missingActive===e.id?"#e6a02c":chosen.includes(e.id)?"#1e8bc5":covered.includes(e.id)?"#28a561":unknown(e.id)?"#ac842b":"#346372";svg+='<line x1="'+x+'" y1="'+y+'" x2="'+x2+'" y2="'+y2+'" stroke="'+col+'" stroke-width="'+(chosen.includes(e.id)||missingActive===e.id?6:4)+'" stroke-linecap="round"/>';svg+='<line x1="'+x+'" y1="'+y+'" x2="'+x2+'" y2="'+y2+'" stroke="#fff" stroke-opacity="0" stroke-width="30" data-edge="'+e.id+'" style="cursor:pointer"/>'});
  if(t.step!==4){
-  const occupied=t.step===3?R.filter(r=>!t.areaDone.includes(r.id)).map(r=>({x:X+(r.x+r.w/2)*scale-13,y:Y+(r.y+r.h/2)*scale-13,w:26,h:26})):[]; 
+  const occupied=t.step===3?R.filter(r=>!t.areaDone.includes(r.id)).map(r=>({x:X+(r.x+r.w/2)*scale-(areaSelected===r.id?23:13),y:Y+(r.y+r.h/2)*scale-(areaSelected===r.id?23:13),w:areaSelected===r.id?46:26,h:areaSelected===r.id?46:26})):[]; 
   const overlap=(a,b)=>Math.max(0,Math.min(a.x+a.w,b.x+b.w)-Math.max(a.x,b.x))*Math.max(0,Math.min(a.y+a.h,b.y+b.h)-Math.max(a.y,b.y));
   g.edges.forEach(e=>{
    const [x,y]=xy(e.a),[x2,y2]=xy(e.b),nx=Math.sign(e.dy),ny=-Math.sign(e.dx),mx=(x+x2)/2,my=(y+y2)/2;
-   const hidden=t.shape.hidden.includes(e.id),solved=t.solved.includes(e.id),unknown=hidden&&!solved;
-   let str=unknown?String.fromCharCode(65+t.shape.hidden.indexOf(e.id))+" = ?":String(e.len);
-   if(t.step===2)str=""+(e.id+1)+": "+e.len;
+   const hidden=t.shape.hidden.includes(e.id),solved=t.solved.includes(e.id),isUnknown=hidden&&!solved;
+   let str=isUnknown?String.fromCharCode(65+t.shape.hidden.indexOf(e.id))+" ?":String(e.len);
    const w=str.length*9+5,h=23,offset=nx?w/2+5:17;
    // Prefer labels outside, but use the other side of a short/recessed edge if needed.
    const candidates=[];
@@ -168,7 +184,10 @@ function renderFigure(){
    }
    candidates.sort((a,b)=>a.cost-b.cost);
    const v=candidates[0]||{cx:mx+nx*offset,cy:my+ny*offset,b:{x:mx-w/2,y:my-h/2,w,h}};
-   occupied.push(v.b);svg+=label(v.cx,v.cy,str,unknown?"hidden":solved?"good":"known")
+   occupied.push(v.b);
+   const kind=isUnknown?"hidden":chosen.includes(e.id)?"chosen":covered.includes(e.id)||solved?"good":"known";
+   if(t.step===2)svg+='<g data-edge="'+e.id+'" style="cursor:pointer"><rect x="'+(v.cx-w/2-3)+'" y="'+(v.cy-13)+'" width="'+(w+6)+'" height="26" rx="7" fill="'+(isUnknown?"#fff0c8":chosen.includes(e.id)?"#e4f2fb":"#fff")+'" fill-opacity="'+(isUnknown||chosen.includes(e.id)?"1":"0.92")+'"/>'+label(v.cx,v.cy,str,kind)+'</g>';
+   else svg+=label(v.cx,v.cy,str,kind)
   });
  }
  $("figure").innerHTML=svg;
@@ -176,51 +195,109 @@ function renderFigure(){
  $("shapeName").textContent=TYPES[g.type];
  const badges=[];if(t.step>=3)badges.push('<span class="pill good">✓ Omtrek '+g.perim+' cm</span>');if(t.step===4)badges.push('<span class="pill good">✓ Oppervlakte '+g.area+' cm²</span>');$("figureFooter").innerHTML=badges.join("");
 }
-function progress(){const n=state.found.length;$("albumCount").textContent=n+"/30";$("progressBar").style.width=(n/30*100)+"%";document.querySelector(".travel-progress").setAttribute("aria-valuenow",n);$("progressText").textContent=n+" van 30 bestemmingen ontdekt";$("taskText").textContent="Opdracht "+(state.number+1);
- $("steps").innerHTML=["Zijden","Omtrek","Oppervlakte"].map((x,i)=>'<div class="step '+(current().step===i+1?"active":current().step>i+1?"done":"")+'"><span class="step-num">'+(current().step>i+1?"✓":i+1)+'</span><span>'+x+'</span></div>').join("");
+function progress(){
+ const n=state.found.length;$("albumCount").textContent=n+"/30";$("progressBar").style.width=(n/30*100)+"%";document.querySelector(".travel-progress").setAttribute("aria-valuenow",n);$("progressText").textContent=n+" van 30 bestemmingen ontdekt";$("taskText").textContent="Opdracht "+(state.number+1);
+ $("steps").innerHTML=["Omtrek","Oppervlakte"].map((x,i)=>'<div class="step '+(current().step===i+2?"active":current().step>i+2?"done":"")+'"><span class="step-num">'+(current().step>i+2?"✓":i+1)+'</span><span>'+x+'</span></div>').join("");
 }
 function feedback(s,ok=false){const f=$("feedback");if(f){f.textContent=s;f.classList.toggle("ok",ok)}}
-function hintMarkup(){return '<button class="hint" id="hintBtn" type="button" aria-expanded="'+hintOpen+'">💡 '+(hintOpen?"Verberg hint":"Hint")+'</button><div class="hintbox" id="hintBox" '+(hintOpen?"":"hidden")+'>'+hintText()+'</div>'}
+function unknown(id){const t=current();return t.shape.hidden.includes(id)&&!t.solved.includes(id)}
+function selectedGroups(){return selection.map(id=>current().groups.find(g=>g.id===id)).filter(Boolean)}
+function missingHint(id){
+ const g=geom(),e=g.edges[id];
+ if(g.type===1)return "Een vierkant heeft vier even lange zijden. Kijk naar de lengte die je al weet.";
+ const axis=e.dx?"dx":"dy",sign=Math.sign(e[axis]),opposite=g.edges.filter(k=>Math.sign(k[axis])===-sign),same=g.edges.filter(k=>k.id!==id&&Math.sign(k[axis])===sign);
+ const a=opposite.map(k=>k.len).join(" + "),b=same.map(k=>k.len).join(" + ");
+ return "De totale lengte "+(axis==="dx"?"naar links en naar rechts":"naar boven en naar beneden")+" is gelijk. Probeer "+(opposite.length>1&&same.length?"("+a+")":a)+(same.length?" − "+(same.length>1?"("+b+")":b):"")+"."
+}
 function hintText(){
- const t=current(),g=geom();
- if(t.step===1)return g.type===1?"Bij een vierkant zijn alle zijden even lang.":"Kijk naar de horizontale en verticale zijden. De totale lengte naar rechts is even groot als die naar links. De totale lengte naar boven is even groot als die naar beneden.";
- if(t.step===2)return "De omtrek is de lengte van de hele buitenrand. Tik twee of meer zijden aan. Tel de gekozen lengtes op. Tel daarna ook de tussenuitkomsten bij elkaar op. Een groene zijde is al meegeteld.";
- if(t.step===3){const r=rects().find(r=>r.id===areaSelected);return r?"Deel "+(r.id+1)+" is een rechthoek van "+r.w+" cm bij "+r.h+" cm. Oppervlakte = lengte × breedte.":"Bereken van elk rechthoekig deel de lengte × breedte. Tel de deeloppervlakten bij elkaar op."}
- return "";
+ const t=current(),R=rects();
+ if(t.step===2&&missingActive!==null)return missingHint(missingActive);
+ if(t.step===2)return "Tel iedere buitenzijde één keer mee. Een groene zijde zit al in een tussenuitkomst. Die tussenuitkomst kun je weer bij andere lengtes optellen.";
+ if(t.step===3){
+  if(t.areaDone.length===R.length)return "Tel de oppervlakten van alle rechthoekige delen bij elkaar op.";
+  return "Kies een rechthoekig deel. De horizontale en verticale maat staan in het geselecteerde deel. Oppervlakte = lengte × breedte.";
+ }return "";
 }
-const field=(id,placeholder="?",className="operand",label="Getal")=>'<input id="'+id+'" class="'+className+'" inputmode="numeric" pattern="[0-9]*" type="text" autocomplete="off" placeholder="'+placeholder+'" aria-label="'+label+'">';
-function equation(count,operators,caption,unit){const opts=operators.map(s=>'<option value="'+s+'" '+(s===op?"selected":"")+'>'+s+'</option>').join("");
- let inputs=range(count).map((_,i)=>field("n"+i,"?","operand","Getal "+(i+1))).join(operators.length>1?'<select id="operator" aria-label="Rekenteken">'+opts+'</select>':'<span class="operator">'+operators[0]+'</span>');
- return '<form id="equation" class="calculator"><div class="calc-caption">'+esc(caption)+'</div><div class="equation">'+inputs+'<span class="operator">=</span>'+field("result","?","result","Uitkomst")+'<span class="operator">'+unit+'</span><button class="check" type="submit" aria-label="Controleer berekening">✓</button></div></form>';
+function hintMarkup(){return '<button class="hint" id="hintBtn" type="button" aria-expanded="'+hintOpen+'">💡 '+(hintOpen?"Verberg hint":"Hint")+'</button><div class="hintbox" id="hintBox" '+(hintOpen?"":"hidden")+'>'+esc(hintText())+'</div>'}
+function logMarkup(title,items){if(!items.length)return "";return '<details class="log"><summary>'+title+'</summary><ul>'+items.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></details>'}
+function choicesFor(q){
+ if(!choiceCache.has(q.key)){
+  const a=[q.correct],candidates=[...(q.distractors||[]),q.correct-2,q.correct+2,q.correct-1,q.correct+1,q.correct+3,q.correct-3,q.correct+4,q.correct+5];
+  for(const v of candidates){if(Number.isInteger(v)&&v>0&&!a.includes(v))a.push(v);if(a.length===4)break}
+  for(let n=1;a.length<4;n++){if(!a.includes(q.correct+n))a.push(q.correct+n)}
+  choiceCache.set(q.key,shuffle(a));
+ }return choiceCache.get(q.key)
 }
-function logMarkup(title,items){if(!items.length)return "";return '<details class="log" open><summary>'+title+'</summary><ul>'+items.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></details>'}
-function renderWork(){
- const t=current(),g=geom(),R=rects();
- let html="";
- if(t.step===1){
-  html='<h2>1. Bereken de ontbrekende zijden</h2><p class="intro">Vul de lengte van iedere letter in. Tik op het vinkje om te controleren.</p><div class="stack">';
-  for(const id of t.shape.hidden){const e=g.edges[id],letter=String.fromCharCode(65+t.shape.hidden.indexOf(id)),done=t.solved.includes(id);html+='<form class="side-entry" data-side="'+id+'"><label class="side-letter" for="side'+id+'">'+letter+' =</label><input id="side'+id+'" inputmode="numeric" pattern="[0-9]*" type="text" autocomplete="off" placeholder="?" aria-label="Lengte zijde '+letter+'" '+(done?'readonly value="'+e.len+'"':"")+'><span>cm</span><button class="check '+(done?"good":"")+'" type="submit" aria-label="Controleer zijde '+letter+'" '+(done?"disabled":"")+'>✓</button></form>'}
-  html+='</div><div id="feedback" class="feedback" role="status" aria-live="polite"></div>'+hintMarkup();
- }else if(t.step===2){
-  let selected=t.groups.filter(gr=>selection.includes(gr.id));let allEqual=selected.length>=2&&selected.every(gr=>gr.value===selected[0].value);
-  if(!allEqual)op="+";
-  html='<h2>2. Bereken de omtrek</h2><p class="intro">Kies minstens twee zijden of tussenuitkomsten. Vul de berekening in. De zijden kleuren groen als ze zijn meegeteld.</p><div class="chips" aria-label="Kies zijden of tussenuitkomsten">';
-  t.groups.forEach(gr=>{const sub=gr.ids.length>1;html+='<button type="button" class="chip '+(sub?"subtotal ":"")+(selection.includes(gr.id)?"selected":"")+'" data-group="'+gr.id+'" aria-pressed="'+selection.includes(gr.id)+'">'+(sub?"Tussenuitkomst":"Zijde "+(gr.ids[0]+1))+'<small>'+gr.value+' cm</small></button>'});
-  html+='</div>';
-  if(selected.length>=2){const count=op==="×"?2:selected.length;const caption=op==="×"?"Aantal × gelijke lengte":selected.length+" gekozen lengtes optellen";html+=equation(count,selected.length===2&&allEqual?["+","×"]:[op],caption,"cm");
-   if(selected.length>2&&allEqual)html+='<button class="secondary" id="multiplyToggle" type="button">'+(op==="×"?"Gebruik optellen":"Gebruik vermenigvuldigen")+'</button>';
-  }else html+='<p class="calc-help">Tik op zijden in de tekening of op de knoppen hierboven.</p>';
-  html+='<div id="feedback" class="feedback" role="status" aria-live="polite"></div>'+hintMarkup()+logMarkup("Jouw omtrekberekeningen",t.perLog);
+function getQuestion(){
+ const t=current(),g=geom(),R=rects(),prefix=state.number+":";
+ if(t.step===2){
+  if(missingActive!==null&&unknown(missingActive)){
+   const e=g.edges[missingActive],axis=e.dx?"dx":"dy",opp=sum(g.edges.filter(k=>Math.sign(k[axis])===-Math.sign(e[axis])).map(k=>k.len));
+   return{kind:"missing",key:prefix+"missing:"+e.id,id:e.id,correct:e.len,unit:"cm",distractors:[opp,e.len-1,e.len+1,e.len+2]}
+  }
+  const groups=selectedGroups();if(groups.length>=2){
+   const vals=groups.map(gr=>gr.value),correct=sum(vals);
+   return{kind:"perim",key:prefix+"perim:"+groups.map(gr=>gr.id).sort().join(","),vals,groups,correct,unit:"cm",distractors:[correct-vals.at(-1),correct+vals[0],correct-vals[0],correct+1]}
+  }
  }else if(t.step===3){
-  let done=t.areaDone.length;
-  if(done<R.length&&(areaSelected===null||t.areaDone.includes(areaSelected)))areaSelected=R.find(r=>!t.areaDone.includes(r.id)).id;
-  html='<h2>3. Bereken de oppervlakte</h2><p class="intro">'+(R.length>1?"Bereken de rechthoekige delen. Elk goed antwoord onthult een stukje van het plaatje.":"Bereken de lengte × breedte van de vorm om het plaatje te onthullen.")+'</p>';
+  if(t.areaDone.length===R.length){
+   if(sumSelection.length===R.length){const vals=sumSelection.map(id=>R.find(r=>r.id===id)).filter(Boolean).map(r=>r.w*r.h);if(vals.length!==R.length)return null;
+    return{kind:"total",key:prefix+"total:"+t.mode,vals,correct:g.area,unit:"cm²",distractors:[g.area-vals.at(-1),g.area+vals[0],g.area-1,g.area+2]}}
+  }else if(areaSelected!==null&&dimSelection.length===2&&!t.areaDone.includes(areaSelected)){
+   const r=R.find(r=>r.id===areaSelected);if(!r)return null;
+   const vals=dimSelection.map(d=>d==="w"?r.w:r.h),correct=r.w*r.h;
+   return{kind:"part",key:prefix+"part:"+t.mode+":"+r.id,id:r.id,vals,correct,unit:"cm²",distractors:[r.w+r.h,correct-r.w,correct+r.h,correct+1]}
+  }
+ }return null
+}
+function answerMarkup(q){
+ if(!q)return "";
+ const wrong=wrongChoices.get(q.key)||new Set();
+ return '<div class="answer-label">Kies de juiste uitkomst</div><div class="answers" role="group" aria-label="Kies de juiste uitkomst">'+choicesFor(q).map(v=>'<button type="button" class="answer '+(wrong.has(v)?"wrong":"")+'" data-answer="'+v+'" data-question="'+esc(q.key)+'" '+(wrong.has(v)?"disabled":"")+'>'+v+' <small>'+q.unit+'</small></button>').join("")+'</div>';
+}
+function mathTokens(vals,operator,unit,slots=0){
+ const tokens=vals.map(v=>'<span class="math-token">'+v+'</span>');
+ while(tokens.length<slots)tokens.push('<span class="math-token vacant">?</span>');
+ if(tokens.length===0)tokens.push('<span class="math-token vacant">?</span>');
+ return '<div class="math-expression" aria-label="Berekening">'+tokens.join('<span class="math-op">'+operator+'</span>')+'<span class="math-op">=</span><span class="math-token total">?</span><span class="math-unit">'+unit+'</span></div>';
+}
+function renderWork(){
+ const t=current(),g=geom(),R=rects(),q=getQuestion();let html="";
+ if(t.step===2){
+  const accounted=t.groups.filter(gr=>gr.ids.length>1).flatMap(gr=>gr.ids).length,chosen=selectedGroups();
+  html='<h2>1. Verzamel de omtrek</h2><p class="intro">Tik op de zijden of getalkaartjes. Bij een vraagteken bereken je de lengte eerst. Tel de getallen in één keer of in groepjes op.</p>';
+  if(q?.kind==="missing"){
+   const letter=String.fromCharCode(65+t.shape.hidden.indexOf(q.id));
+   html+='<div class="calculator missing-box"><div class="split-row"><h3>Hoe lang is zijde '+letter+'?</h3><button class="tiny-link" id="closeMissing" type="button">Terug</button></div><p class="small">Kijk naar de andere maten in de vorm.</p>'+answerMarkup(q)+'<div id="feedback" class="feedback" role="status" aria-live="polite"></div>'+hintMarkup()+'</div>';
+  }
+  html+='<div class="meter-row"><span>Meegerekend: <b>'+accounted+' / '+g.edges.length+' zijden</b></span><span>📏</span></div><div class="mini-meter"><span style="width:'+100*accounted/g.edges.length+'%"></span></div>';
+  html+='<div class="chips edge-chips" aria-label="Kies zijden of tussenuitkomsten">';
+  t.groups.forEach(gr=>{
+   const isSub=gr.ids.length>1,isUnknown=!isSub&&unknown(gr.ids[0]),active=selection.includes(gr.id),pending=isUnknown&&missingActive===gr.ids[0];
+   const letter=String.fromCharCode(65+t.shape.hidden.indexOf(gr.ids[0]));
+   html+='<button type="button" class="chip number-chip '+(isSub?"subtotal ":"")+(isUnknown?"mystery ":"")+(active?"selected ":"")+(pending?"pending":"")+'" data-group="'+gr.id+'" aria-pressed="'+(active||pending)+'"><strong>'+(isUnknown?letter+' ?':gr.value+' cm')+'</strong><small>'+(isSub?"Tussenuitkomst":isUnknown?"Ontbrekende zijde":"Zijde "+(gr.ids[0]+1))+'</small></button>'
+  });html+='</div>';
+  if(q?.kind!=="missing"){
+   html+='<div class="calculator"><div class="split-row"><h3>Jouw optelsom</h3>'+(chosen.length?'<button class="tiny-link" id="clearSelection" type="button">Wis selectie</button>':'')+'</div>'+mathTokens(chosen.map(gr=>gr.value),"+","cm",Math.max(2,chosen.length))+(q?answerMarkup(q):'<p class="small">Kies minstens twee lengtes om op te tellen.</p>')+'</div><div id="feedback" class="feedback" role="status" aria-live="polite"></div>'+hintMarkup();
+  }
+  html+=logMarkup("Jouw omtrekberekeningen",t.perLog);
+ }else if(t.step===3){
+  const done=t.areaDone.length,allDone=done===R.length,r=R.find(r=>r.id===areaSelected);
+  html='<h2>2. Onthul de oppervlakte</h2><p class="intro">'+(allDone?"Klik alle deeloppervlakten bij elkaar voor het totaal.":"Klik op een deel, verzamel de twee maten en kies de juiste uitkomst. Elk goed antwoord onthult een stukje van het plaatje.")+'</p>';
   const other=partition(g,t.mode!==1),signature=rs=>rs.map(r=>[r.x,r.y,r.w,r.h].join(",")).sort().join(";");
-  if(done===0&&signature(other)!==signature(R))html+='<button class="secondary" id="splitToggle" type="button">Andere verdeling ↔</button>';
-  html+='<p class="part-progress">'+done+' van '+R.length+' delen berekend</p><div class="chips">';
-  R.forEach(r=>{let d=t.areaDone.includes(r.id);html+='<button class="chip '+(d?"complete":areaSelected===r.id?"selected":"")+'" data-area="'+r.id+'" type="button" '+(d?"disabled":"")+'>'+ (d?'✓ Deel '+(r.id+1)+' · '+r.w*r.h+' cm²':'Deel '+(r.id+1)) +'</button>'});html+='</div>';
-  if(done===R.length){op="+";html+='<h3>Tel de oppervlakten bij elkaar op</h3>'+equation(R.length,["+"],"Vul de deeloppervlakten en de totale oppervlakte in","cm²")}
-  else{if(areaSelected===null||t.areaDone.includes(areaSelected))areaSelected=R.find(r=>!t.areaDone.includes(r.id)).id;html+=equation(2,["×","+","−","÷"],"Bereken deel "+(areaSelected+1)+" (lengte × breedte)","cm²")}
+  if(done===0&&signature(other)!==signature(R))html+='<button class="secondary split-toggle" id="splitToggle" type="button">Andere verdeling ↔</button>';
+  html+='<div class="meter-row"><span>Onthuld: <b>'+done+' / '+R.length+' delen</b></span><span>🐭</span></div><div class="mini-meter"><span style="width:'+100*done/R.length+'%"></span></div><div class="chips area-chips">';
+  R.forEach(rect=>{
+   const d=t.areaDone.includes(rect.id),selected=allDone?sumSelection.includes(rect.id):areaSelected===rect.id;
+   html+='<button type="button" class="chip number-chip '+(d?"complete ":"")+(selected?"selected":"")+'" '+(allDone?'data-sum="'+rect.id+'"':'data-area="'+rect.id+'"')+' aria-pressed="'+selected+'" '+(d&&!allDone?"disabled":"")+'><strong>'+(d?"✓ "+rect.w*rect.h+" cm²":"Deel "+(rect.id+1))+'</strong><small>'+(d?"Deel "+(rect.id+1):"Onthul dit deel")+'</small></button>'
+  });html+='</div>';
+  if(allDone){
+   const vals=sumSelection.map(id=>R.find(r=>r.id===id).w*R.find(r=>r.id===id).h);
+   html+='<div class="calculator"><div class="split-row"><h3>Totale oppervlakte</h3>'+(vals.length?'<button id="clearSum" class="tiny-link" type="button">Wis selectie</button>':'')+'</div>'+mathTokens(vals,"+","cm²",R.length)+(q?answerMarkup(q):'<p class="small">Tik op alle deeloppervlakten hierboven.</p>')+'</div>';
+  }else if(r&&!t.areaDone.includes(r.id)){
+   const vals=dimSelection.map(d=>d==="w"?r.w:r.h);
+   html+='<div class="calculator"><h3>Deel '+(r.id+1)+': klik de twee maten aan</h3><div class="dimension-buttons"><button type="button" class="dimension '+(dimSelection.includes("w")?"selected":"")+'" data-dim="w" aria-pressed="'+dimSelection.includes("w")+'"><span>↔</span> '+r.w+' cm</button><button type="button" class="dimension '+(dimSelection.includes("h")?"selected":"")+'" data-dim="h" aria-pressed="'+dimSelection.includes("h")+'"><span>↕</span> '+r.h+' cm</button></div>'+mathTokens(vals,"×","cm²",2)+(q?answerMarkup(q):'<p class="small">Klik de horizontale én verticale maat aan.</p>')+'</div>';
+  }else html+='<div class="calc-help">👆 Tik op een gekleurd deel in de vorm of op een kaartje hierboven.</div>';
   html+='<div id="feedback" class="feedback" role="status" aria-live="polite"></div>'+hintMarkup()+logMarkup("Jouw oppervlakteberekeningen",t.areaLog);
  }else{
   const id=rewardId(),d=DEST[id],all=state.found.length===30;
@@ -229,57 +306,72 @@ function renderWork(){
  $("work").innerHTML=html;
 }
 function render(){progress();renderWork();renderFigure();save()}
-function nextStage(step){current().step=step;selection=[];op=step===3?"×":"+";areaSelected=null;hintOpen=false;render()}
+function refresh(){renderWork();renderFigure()}
+function resetInteraction(){selection=[];missingActive=null;areaSelected=null;dimSelection=[];sumSelection=[];hintOpen=false;choiceCache.clear();wrongChoices.clear()}
+function nextStage(step){current().step=step;resetInteraction();render()}
 function finish(){const t=current(),id=rewardId();if(!state.found.includes(id))state.found.push(id);t.rewarded=true;nextStage(4);burst()}
 function burst(){if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;const colors=["#45b78b","#ffe08a","#81cbe6","#f49eb8","#9f8ada"];const c=$("confetti");c.innerHTML=range(42).map(i=>'<i style="left:'+rand(1,99)+'%;background:'+colors[i%colors.length]+';--dx:'+rand(-90,90)+'px;animation-delay:'+rand(0,35)/100+'s"></i>').join("");setTimeout(()=>c.innerHTML="",2200)}
-function nextTask(){state.number++;const index=state.number%30;if(index===0)state.typeOrder=Array.from({length:5},()=>shuffle(range(6))).flat();state.task=mkTask(state.typeOrder[index]);selection=[];op="+";areaSelected=null;hintOpen=false;render();window.scrollTo({top:0,behavior:"smooth"})}
-function selectGroup(id){if(!current().groups.some(g=>g.id===id))return;selection=selection.includes(id)?selection.filter(x=>x!==id):[...selection,id];op="+";renderWork();renderFigure()}
-function selectArea(id){if(current().step!==3||current().areaDone.includes(id))return;areaSelected=id;op="×";renderWork();renderFigure()}
-function checkEquation(ev){
- ev.preventDefault();const t=current(),g=geom(),R=rects(),vals=Array.from(ev.target.querySelectorAll(".operand")).map(e=>num(e.value)),result=num($("result").value),operator=$("operator")?.value||op;
- if(vals.some(x=>!Number.isSafeInteger(x))||!Number.isSafeInteger(result)){feedback("Vul alle getallen in.");return}
- if(t.step===2){
-  const selected=t.groups.filter(gr=>selection.includes(gr.id)),target=sum(selected.map(gr=>gr.value)),expected=selected.map(gr=>gr.value);
-  const ok=operator==="+"?equalSet(vals,expected)&&result===target:operator==="×"&&selected.every(gr=>gr.value===expected[0])&&equalSet(vals,[selected.length,expected[0]])&&result===target;
-  if(!ok){feedback("Nog niet goed. Gebruik de gekozen lengtes en controleer je uitkomst.");return}
-  const group={id:"g"+(++t.serial),ids:selected.flatMap(gr=>gr.ids),value:target};
-  t.perLog.push(vals.join(" "+operator+" ")+" = "+result+" cm");t.groups=t.groups.filter(gr=>!selection.includes(gr.id));t.groups.push(group);selection=[];op="+";
-  if(t.groups.length===1){if(t.groups[0].value!==g.perim)throw Error("Perimeter mismatch");nextStage(3)}else{render();feedback("Goed! De gekozen zijden zijn meegerekend.",true)}
- }else if(t.step===3){
-  if(t.areaDone.length===R.length){
-   const expected=R.map(r=>r.w*r.h);
-   if(!equalSet(vals,expected)||result!==g.area){feedback("Tel alle deeloppervlakten op. Probeer opnieuw.");return}
-   t.areaLog.push(vals.join(" + ")+" = "+result+" cm²");finish();return;
-  }
-  const r=R.find(r=>r.id===areaSelected);
-  if(!r||operator!=="×"||!equalSet(vals,[r.w,r.h])||result!==r.w*r.h){feedback("Nog niet goed. Gebruik lengte × breedte van dit deel.");return}
-  t.areaDone.push(r.id);t.areaLog.push("Deel "+(r.id+1)+": "+vals.join(" × ")+" = "+result+" cm²");
-  if(R.length===1){finish();return}
-  areaSelected=R.find(r=>!t.areaDone.includes(r.id))?.id??null;op=t.areaDone.length===R.length?"+":"×";render();feedback("Goed! Er verschijnt een stukje van het plaatje.",true)
- }
+function nextTask(){state.number++;const index=state.number%30;if(index===0)state.typeOrder=Array.from({length:5},()=>shuffle(range(6))).flat();state.task=mkTask(state.typeOrder[index]);resetInteraction();render();window.scrollTo({top:0,behavior:"smooth"})}
+function selectGroup(id){
+ const t=current(),group=t.groups.find(gr=>gr.id===id);if(t.step!==2||!group)return;
+ hintOpen=false;
+ if(group.ids.length===1&&unknown(group.ids[0])){missingActive=group.ids[0];refresh();return}
+ missingActive=null;selection=selection.includes(id)?selection.filter(x=>x!==id):[...selection,id];refresh()
 }
-$("work").addEventListener("submit",ev=>{
- if(ev.target.id==="equation"){checkEquation(ev);return}
- const form=ev.target.closest("[data-side]");if(!form)return;ev.preventDefault();const id=Number(form.dataset.side),e=geom().edges[id],input=$("side"+id);
- if(current().solved.includes(id))return;
- if(num(input.value)!==e.len){input.classList.add("bad");feedback("Deze lengte klopt nog niet. Probeer opnieuw.");input.focus();return}
- current().solved.push(id);if(current().solved.length===current().shape.hidden.length)nextStage(2);else{const drafts=Object.fromEntries(current().shape.hidden.filter(x=>!current().solved.includes(x)).map(x=>[x,$("side"+x)?.value||""]));render();Object.entries(drafts).forEach(([x,v])=>{$("side"+x).value=v});feedback("Goed! Deze zijde is ingevuld.",true);$("side"+current().shape.hidden.find(x=>!current().solved.includes(x)))?.focus()}
-});
-$("work").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;
- if(b.dataset.group)selectGroup(b.dataset.group);
+function selectArea(id){
+ const t=current(),R=rects();if(t.step!==3||!R.some(r=>r.id===id))return;
+ if(t.areaDone.length===R.length){selectSum(id);return}
+ if(t.areaDone.includes(id))return;
+ if(areaSelected!==id){areaSelected=id;dimSelection=[];hintOpen=false}refresh()
+}
+function selectDim(d){if(current().step!==3||areaSelected===null||current().areaDone.includes(areaSelected)||!["w","h"].includes(d))return;dimSelection=dimSelection.includes(d)?dimSelection.filter(x=>x!==d):[...dimSelection,d];refresh()}
+function selectSum(id){const R=rects();if(current().step!==3||current().areaDone.length!==R.length||!R.some(r=>r.id===id))return;sumSelection=sumSelection.includes(id)?sumSelection.filter(x=>x!==id):[...sumSelection,id];refresh()}
+function checkAnswer(value,key){
+ const q=getQuestion(),t=current(),g=geom(),R=rects();if(!q||q.key!==key||!choicesFor(q).includes(value))return;
+ if(value!==q.correct){
+  const wrong=wrongChoices.get(key)||new Set();wrong.add(value);wrongChoices.set(key,wrong);renderWork();feedback("Bijna! Probeer een ander antwoord.");return
+ }
+ hintOpen=false;
+ if(q.kind==="missing"){
+  if(!unknown(q.id))return;t.solved.push(q.id);missingActive=null;
+  const gr=t.groups.find(x=>x.ids.length===1&&x.ids[0]===q.id);if(gr&&!selection.includes(gr.id))selection.push(gr.id);
+  render();feedback("Goed! De lengte staat nu in de vorm én in je optelsom.",true);return
+ }
+ if(q.kind==="perim"){
+  const ids=q.groups.flatMap(gr=>gr.ids);if(new Set(ids).size!==ids.length||ids.some(unknown))return;
+  const group={id:"g"+(++t.serial),ids,value:q.correct};t.perLog.push(q.vals.join(" + ")+" = "+q.correct+" cm");t.groups=t.groups.filter(gr=>!selection.includes(gr.id));t.groups.push(group);selection=[];
+  if(t.groups.length===1){if(t.groups[0].value!==g.perim||t.groups[0].ids.length!==g.edges.length)throw Error("Perimeter mismatch");nextStage(3)}else{render();feedback("Goed! De zijden kleuren groen. Tel verder met je tussenuitkomst.",true)}return
+ }
+ if(q.kind==="part"){
+  if(t.areaDone.includes(q.id))return;
+  t.areaDone.push(q.id);t.areaLog.push("Deel "+(q.id+1)+": "+q.vals.join(" × ")+" = "+q.correct+" cm²");areaSelected=null;dimSelection=[];
+  if(R.length===1){finish();return}
+  render();feedback(t.areaDone.length===R.length?"Alle stukjes onthuld! Tel nu de deeloppervlakten bij elkaar op.":"Goed! Er verschijnt een stukje van het plaatje.",true);return
+ }
+ if(q.kind==="total"){t.areaLog.push(q.vals.join(" + ")+" = "+q.correct+" cm²");finish()}
+}
+$("work").addEventListener("click",ev=>{
+ const b=ev.target.closest("button");if(!b||b.disabled)return;
+ if(b.dataset.answer!==undefined)checkAnswer(Number(b.dataset.answer),b.dataset.question);
+ else if(b.dataset.group)selectGroup(b.dataset.group);
  else if(b.dataset.area!==undefined)selectArea(Number(b.dataset.area));
- else if(b.id==="splitToggle"){current().mode=1-current().mode;areaSelected=null;op="×";render()}
- else if(b.id==="multiplyToggle"){op=op==="×"?"+":"×";renderWork()}
+ else if(b.dataset.dim)selectDim(b.dataset.dim);
+ else if(b.dataset.sum!==undefined)selectSum(Number(b.dataset.sum));
+ else if(b.id==="splitToggle"&&current().areaDone.length===0){current().mode=1-current().mode;areaSelected=null;dimSelection=[];sumSelection=[];hintOpen=false;render()}
+ else if(b.id==="closeMissing"){missingActive=null;hintOpen=false;refresh()}
+ else if(b.id==="clearSelection"){selection=[];refresh()}
+ else if(b.id==="clearSum"){sumSelection=[];refresh()}
  else if(b.id==="hintBtn"){hintOpen=!hintOpen;const h=$("hintBox");h.hidden=!hintOpen;b.textContent="💡 "+(hintOpen?"Verberg hint":"Hint");b.setAttribute("aria-expanded",hintOpen)}
  else if(b.id==="next")nextTask()
 });
-$("work").addEventListener("change",ev=>{if(ev.target.id!=="operator")return;op=ev.target.value;if(current().step===2){document.querySelector(".calc-caption").textContent=op==="×"?"Aantal × gelijke lengte":selection.length+" gekozen lengtes optellen"} });
-$("work").addEventListener("input",ev=>{ev.target.classList.remove("bad");feedback("")});
-$("figure").addEventListener("click",ev=>{if(ev.target.dataset.part!==undefined)selectArea(Number(ev.target.dataset.part));if(ev.target.dataset.edge!==undefined){const id=Number(ev.target.dataset.edge),group=current().groups.find(g=>g.ids.includes(id));if(group)selectGroup(group.id)}});
+$("figure").addEventListener("click",ev=>{
+ const dim=ev.target.closest("[data-dim]");if(dim){selectDim(dim.dataset.dim);return}
+ const part=ev.target.closest("[data-part]");if(part){selectArea(Number(part.dataset.part));return}
+ const edge=ev.target.closest("[data-edge]");if(edge){const id=Number(edge.dataset.edge),group=current().groups.find(g=>g.ids.includes(id));if(group)selectGroup(group.id)}
+});
 function album(){const n=state.found.length;$("albumSubtitle").textContent=n===30?"Alle bestemmingen ontdekt!":n+" van 30 bestemmingen ontdekt";$("albumGrid").innerHTML=DEST.map((d,i)=>state.found.includes(i)?'<div class="album-card">'+imageTile(i)+'<p>'+esc(d[0])+'</p></div>':'<div class="album-card"><div class="locked" aria-label="Nog niet ontdekt">🔒</div><p>Onbekend</p></div>').join("");$("album").showModal()}
 $("albumOpen").onclick=album;$("albumClose").onclick=()=>$("album").close();$("album").addEventListener("click",e=>{if(e.target===$("album"))$("album").close()});
-$("reset").onclick=()=>{if(confirm("Wil je echt alle plaatjes en voortgang wissen?")){state=fresh();selection=[];op="+";areaSelected=null;hintOpen=false;render();window.scrollTo(0,0)}};
-if(current().step===3)op=current().areaDone.length===rects().length?"+":"×";
+$("reset").onclick=()=>{if(confirm("Wil je echt alle plaatjes en voortgang wissen?")){state=fresh();resetInteraction();render();window.scrollTo(0,0)}};
 render();
 </script>
 </body></html>
